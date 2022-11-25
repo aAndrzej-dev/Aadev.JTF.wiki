@@ -1,1 +1,1 @@
-Welcome to the Aadev.JTF wiki!
+# Json Template Format Wiki
