@@ -1,4 +1,3 @@
-# JSON Template File Format
 ## Main File
 > Main file is a file which contains structure of template.
 
