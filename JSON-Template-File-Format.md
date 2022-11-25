@@ -26,7 +26,7 @@
 * `id` (string): Unique identifier used in conditions and direct sources.
 * `condition` (string): A condition for displaying node.
 
-## JtNode Types:
+## JtNode Types
 * `unknown` (0): Unknown node type (Shouldn't be used).
 * `bool` (1): Bool node type. Values: `true`, `false` 
 * `byte` (2): Byte node type. Values: integers between `0` and `255`
