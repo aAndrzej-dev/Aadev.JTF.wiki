@@ -66,7 +66,7 @@
 
 
 ## JtByte Node
-**Inherit form [JtValue](#JtValue)**
+**Inherit form [JtValue](#JtValue-Node)**
 
 **JSON Properties:**
 * `max`: Optional. Maximum value of the JSON token. Default is `255`.
@@ -74,7 +74,7 @@
 
 
 ## JtShort Node
-**Inherit form [JtValue](#JtValue)**
+**Inherit form [JtValue](#JtValue-Node)**
 
 **JSON Properties:**
 * `max`: Optional. Maximum value of the JSON token. Default is `32 767`.
@@ -82,7 +82,7 @@
 
 
 ## JtInt Node
-**Inherit form [JtValue](#JtValue)**
+**Inherit form [JtValue](#JtValue-Node)**
 
 **JSON Properties:**
 * `max`: Optional. Maximum value of the JSON token. Default is `2 147 483 647`.
@@ -90,7 +90,7 @@
 
 
 ## JtLong Node
-**Inherit form [JtValue](#JtValue)**
+**Inherit form [JtValue](#JtValue-Node)**
 
 **JSON Properties:**
 * `max`: Optional. Maximum value of the JSON token. Default is `9 223 372 036 854 775 807`.
@@ -98,7 +98,7 @@
 
 
 ## JtFloat Node
-**Inherit form [JtValue](#JtValue)**
+**Inherit form [JtValue](#JtValue-Node)**
 
 **JSON Properties:**
 * `max`: Optional. Maximum value of the JSON token. Default is `3.40282346638528859e+38`.
@@ -106,7 +106,7 @@
 
 
 ## JtDouble Node
-**Inherit form [JtValue](#JtValue)**
+**Inherit form [JtValue](#JtValue-Node)**
 
 **JSON Properties:**
 * `max`: Optional. Maximum value of the JSON token. Default is `1.7976931348623157E+308`.
@@ -114,21 +114,21 @@
 
 
 ## JtString Node
-**Inherit form [JtValue](#JtValue)**
+**Inherit form [JtValue](#JtValue-Node)**
 
 **JSON Properties:**
 * `maxLength`: Optional. Maximum length of the string value of the JSON token. When it is `-1`, the max length isn't set. Default is `-1`.
 * `minLength`: Optional. Minimum length of the string value of the JSON token. Default is `0`.
 
 ## JtBlock Node
-**Inherit form [JtContainer](#JtContainer)**
+**Inherit form [JtContainer](#JtContainer-Node)**
 
 **JSON Properties:**
 * `children`: A [JtNodeCollection](#JtNodeCollection) or [reference](#JtSourceReference) to it.
 
 
 ## JtArray Node
-**Inherit form [JtContainer](#JtContainer)**
+**Inherit form [JtContainer](#JtContainer-Node)**
 
 **JSON Properties:**
 * `prefabs`: A [JtNodeCollection](#JtNodeCollection)or [reference](#JtSourceReference) to it.
